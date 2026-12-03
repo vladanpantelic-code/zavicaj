@@ -13,7 +13,7 @@ for (const [k, v] of Object.entries({ ...SINGLE })) SINGLE[k.toLowerCase()] = v.
 
 /** Words kept in Latin: names of projects, tools and sources, and anything with letters Serbian does not use. */
 const KEEP = new Set(["Copernicus", "OpenStreetMap", "Hexpaña", "Karpathy", "usaciv", "Claude", "Anthropic", "GitHub", "MIT",
-  "DOI", "MapLibre", "Mapterhorn", "Zenodo", "CC", "BY", "GLO-90", "DEM", "OSM", "PNG", "URL", "Opus", "Code", "Vite"]);
+  "DOI", "MapLibre", "Mapterhorn", "Zenodo", "CC", "BY", "GLO-90", "DEM", "OSM", "PNG", "URL", "Opus", "Code", "Vite", "GoatCounter"]);
 const FOREIGN = /[qwxyñQWXY]/;
 
 function word(w: string): string {
