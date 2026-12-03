@@ -153,6 +153,8 @@ async function boot(): Promise<void> {
     const search = $<HTMLInputElement>("search");
     search.placeholder = t("search.placeholder", state.lang);
     search.setAttribute("aria-label", t("search.label", state.lang));
+    $("reset-btn").title = t("reset.label", state.lang);
+    $("reset-btn").setAttribute("aria-label", t("reset.label", state.lang));
     const lb = $("lang-btn");
     lb.textContent = t("lang.switch", state.lang);
     lb.setAttribute("aria-label", t("lang.switchLabel", state.lang));
@@ -530,6 +532,22 @@ async function boot(): Promise<void> {
   });
   void getJSON<HistoryFile>("data/history.json").then((h) => { historyFile = h; drawHistory(); }).catch(() => undefined);
   $("nav-serbia").addEventListener("click", () => atlas.goTo(BALKANS));
+  // Start over: the app as on a first visit (Serbia, no place, default indicator, normal view, no extra layers).
+  // Language and script are personal choices and stay.
+  let startedOver = false; // a click before the page has finished loading must not be undone by the link's place
+  $("reset-btn").addEventListener("click", () => {
+    startedOver = true;
+    stopPlay();
+    const search = $<HTMLInputElement>("search");
+    search.value = "";
+    search.dispatchEvent(new Event("input"));
+    if ($("ghost-chip").getAttribute("aria-pressed") === "true") void toggleGhosts(false);
+    if (state.view !== "auto") setView("auto");
+    select(null, false);
+    void setLens("density");
+    atlas.goTo(BALKANS);
+    if (isMobile()) sheet.set("peek");
+  });
   setupSearch($<HTMLInputElement>("search"), $<HTMLUListElement>("search-results"), ctx, () => state.lang, (code) => {
     select({ kind: code.length === 5 ? "mun" : "dis", key: code }, true);
     if (isMobile()) sheet.set("peek"); // show the place on the map; its value stays in the bar
@@ -559,7 +577,8 @@ async function boot(): Promise<void> {
   loadFiner();
   // Reopen the place from a shared link (flying to it unless the link also fixes the view),
   // or the place remembered in this browser (the camera is already where it was).
-  if (url.place) openPlace(url.place, !sharedView);
+  if (startedOver) { /* the visitor already chose to start over */ }
+  else if (url.place) openPlace(url.place, !sharedView);
   else if (saved?.place) openPlace(saved.place, false);
   document.body.classList.add("ready");
 }

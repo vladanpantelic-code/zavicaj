@@ -48,13 +48,20 @@ a { color: var(--link); }
 }
 .chip:hover { background: var(--wash); }
 
-.search { position: relative; padding: 0 20px 12px; }
+.search { position: relative; padding: 0 20px 12px; display: flex; gap: 8px; }
 .search input {
-  width: 100%; height: 40px; border: 1px solid var(--hairline); border-radius: 10px; padding: 0 12px 0 36px; font: inherit; background: #fff
+  flex: 1; min-width: 0; height: 40px; border: 1px solid var(--hairline); border-radius: 10px; padding: 0 12px 0 36px; font: inherit; background: #fff
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23898781' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E")
     no-repeat 11px center / 16px;
 }
 .search input:focus { outline: 2px solid #3987e5; outline-offset: -1px; }
+.reset-btn {
+  flex: none; width: 40px; height: 40px; border: 1px solid var(--hairline); border-radius: 10px; background: #fff; cursor: pointer;
+  display: grid; place-items: center; color: #898781; padding: 0;
+}
+.reset-btn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.reset-btn:hover { color: var(--ink, #222); background: #f6f5f2; }
+.reset-btn:focus-visible { outline: 2px solid #3987e5; outline-offset: -1px; }
 #search-results {
   position: absolute; left: 20px; right: 20px; top: 44px; z-index: 5; margin: 0; padding: 4px; list-style: none;
   background: #fff; border-radius: 10px; box-shadow: var(--shadow); max-height: 320px; overflow: auto;
