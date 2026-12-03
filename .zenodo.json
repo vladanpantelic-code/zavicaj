@@ -1,0 +1,13 @@
+{
+  "title": "Zavičaj: Serbia settlement by settlement, 1948–2022, from public data",
+  "upload_type": "software",
+  "description": "<p>An interactive map of Serbia (Serbian in Latin and Cyrillic, and English) built only from public data of the Statistical Office of the Republic of Serbia. It follows each of 4,720 settlements through every census from 1948 to 2022: a time machine, a population curve and shareable card for every place, the disappearing villages, the 1 km² census grid as night lights, and the most similar places. Every value is computed by a reproducible pipeline from recorded sources with SHA-256 fingerprints.</p><p>Built on the open code of Hexpaña by Jose Fresco Benaim (MIT); the idea of a country map built only from public data comes from Andrej Karpathy's usaciv.</p>",
+  "creators": [{ "name": "Pantelić, Vladan" }],
+  "license": "MIT",
+  "keywords": ["Serbia", "Srbija", "census", "Popis 2022", "settlements", "depopulation", "1948-2022", "1 km grid", "open data", "RZS"],
+  "related_identifiers": [
+    { "identifier": "10.5281/zenodo.24702253", "relation": "isDerivedFrom", "scheme": "doi", "resource_type": "software" },
+    { "identifier": "https://karpathy.ai/usaciv/", "relation": "isDerivedFrom", "scheme": "url" }
+  ],
+  "language": "srp"
+}

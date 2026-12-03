@@ -1,0 +1,12 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+.env
+node_modules/
+dist/
+# raw downloads live outside the repo ($ZAVICAJ_CACHE, default pipeline/.cache)
+cache/
+.claude/settings.local.json
+.cache/
+web/dist-artifact/

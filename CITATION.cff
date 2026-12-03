@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use Zavičaj or its data pipeline, please cite it as below."
+title: "Zavičaj: Serbia settlement by settlement, 1948–2022, from public data"
+type: software
+authors:
+  - family-names: "Pantelić"
+    given-names: "Vladan"
+version: "0.2.0"
+date-released: "2026-12-03"
+license: MIT
+repository-code: "https://github.com/vladanpantelic-code/zavicaj"
+url: "https://vladanpantelic-code.github.io/zavicaj/"
+abstract: >-
+  An interactive map of Serbia (Serbian in Latin and Cyrillic, and English) built only from public data of the
+  Statistical Office of the Republic of Serbia. It follows each of 4,720 settlements through every census from 1948
+  to 2022 (a time machine, a population curve and shareable card for every place), lists the disappearing villages,
+  shows the 1 km² census grid as night lights, and finds the most similar places. Every value is computed by a
+  reproducible pipeline from recorded sources with SHA-256 fingerprints.
+keywords: [Serbia, Srbija, census, popis 2022, settlements, naselja, depopulation, 1948-2022, 1 km grid, open data, RZS]
+references:
+  - type: software
+    title: "Hexpaña: Spain as an equal-area hex map built from public data"
+    authors:
+      - family-names: "Fresco Benaim"
+        given-names: "Jose"
+    doi: "10.5281/zenodo.24702253"
+    repository-code: "https://github.com/Jossifresben/spainciv"
+    license: MIT
+  - type: software
+    title: "usaciv"
+    authors:
+      - family-names: "Karpathy"
+        given-names: "Andrej"
+    url: "https://karpathy.ai/usaciv/"
