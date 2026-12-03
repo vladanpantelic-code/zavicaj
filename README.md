@@ -1,10 +1,10 @@
 # Zavičaj
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24785700.svg)](https://doi.org/10.5281/zenodo.24785700)
+[![DOI](https://zenodo.org/badge/github/1482197211.svg)](https://doi.org/10.5281/zenodo.24785699)
 
 **Srbija, selo po selo, od 1948. do danas** · *Serbia, village by village, 1948 to today*
 
-**[Open the map → vladanpantelic-code.github.io/zavicaj](https://vladanpantelic-code.github.io/zavicaj/)** · Licence: MIT · DOI: [10.5281/zenodo.24785700](https://doi.org/10.5281/zenodo.24785700)
+**[Open the map → vladanpantelic-code.github.io/zavicaj](https://vladanpantelic-code.github.io/zavicaj/)** · Licence: MIT · DOI: [10.5281/zenodo.24785699](https://doi.org/10.5281/zenodo.24785699)
 
 Zavičaj (Serbian for one's native place, the home village) is an interactive map of Serbia built only from public data.
 It follows each of 4,720 settlements through the nine censuses from 1948 to 2022.

@@ -6,7 +6,14 @@ authors:
   - family-names: "Pantelić"
     given-names: "Vladan"
 version: "1.0.0"
-doi: "10.5281/zenodo.24785700"
+doi: "10.5281/zenodo.24785699"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24785699"
+    description: "All versions (always resolves to the latest)"
+  - type: doi
+    value: "10.5281/zenodo.24785700"
+    description: "Version 1.0.0"
 date-released: "2026-12-03"
 license: MIT
 repository-code: "https://github.com/vladanpantelic-code/zavicaj"
