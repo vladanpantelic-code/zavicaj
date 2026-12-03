@@ -67,7 +67,7 @@ const sr = {
   licenseTitle: "Licenca",
   license: "Kod je pod MIT licencom i zadržava napomenu o autorskim pravima projekta Hexpaña (© 2026 Jose Fresco Benaim), na čijem kodu se zasniva. Podaci: © Republički zavod za statistiku, korišćenje uz navođenje izvora; Copernicus DEM © DLR i Airbus, EU.",
   citeTitle: "Kako citirati",
-  cite: "Zavičaj (2026). Interaktivna mapa Srbije po naseljima, 1948–2022, iz podataka Republičkog zavoda za statistiku. Trajni identifikator (DOI) biće dodat pri objavljivanju.",
+  cite: "Pantelić, Vladan (2026). Zavičaj: Interaktivna mapa Srbije po naseljima, 1948–2022, iz podataka Republičkog zavoda za statistiku. DOI: <a href='https://doi.org/10.5281/zenodo.24785700' target='_blank' rel='noopener'>10.5281/zenodo.24785700</a>",
   back: "← Nazad na mapu",
   generated: "Podaci generisani {d}.",
 };
@@ -141,7 +141,7 @@ const en: Record<AboutKey, string> = {
   licenseTitle: "Licence",
   license: "Code under the MIT licence, keeping the copyright notice of Hexpaña (© 2026 Jose Fresco Benaim), whose code it builds on. Data: © Statistical Office of the Republic of Serbia, reuse with attribution; Copernicus DEM © DLR and Airbus, EU.",
   citeTitle: "How to cite",
-  cite: "Zavičaj (2026). An interactive map of Serbia by settlement, 1948–2022, from Statistical Office of the Republic of Serbia data. A persistent identifier (DOI) will be added on publication.",
+  cite: "Pantelić, Vladan (2026). Zavičaj: An interactive map of Serbia by settlement, 1948–2022, from Statistical Office of the Republic of Serbia data. DOI: <a href='https://doi.org/10.5281/zenodo.24785700' target='_blank' rel='noopener'>10.5281/zenodo.24785700</a>",
   back: "← Back to the map",
   generated: "Data generated on {d}.",
 };

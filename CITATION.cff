@@ -5,7 +5,8 @@ type: software
 authors:
   - family-names: "Pantelić"
     given-names: "Vladan"
-version: "0.2.0"
+version: "1.0.0"
+doi: "10.5281/zenodo.24785700"
 date-released: "2026-12-03"
 license: MIT
 repository-code: "https://github.com/vladanpantelic-code/zavicaj"
