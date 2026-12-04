@@ -19,7 +19,7 @@ describe("string tables", () => {
   });
 
   it("every Serbian lens id has a label and a description", () => {
-    const ids = ["density", "change", "change48", "peak", "age", "over65", "under18", "ageing", "masc", "hhsize", "single", "bighh",
+    const ids = ["density", "change", "change48", "peak", "age", "over65", "under18", "kids", "young", "working", "oldest", "ageing", "masc", "hhsize", "single", "bighh",
       "empty", "holiday", "farms", "wage", "elevation", "slope", "y1948", "y1991", "y2022"];
     for (const id of ids) for (const lang of ["sr", "en"] as const) {
       expect(t(`lens.${id}.label` as never, lang)).not.toMatch(/^lens\./);

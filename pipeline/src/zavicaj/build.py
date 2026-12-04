@@ -173,6 +173,10 @@ def settlement_terms(s: gpd.GeoDataFrame, names) -> tuple[pd.DataFrame, dict, di
     terms += [T(a.index, "age", (a.avg * a.total).values, a.total.values),
               T(a.index, "over65", old.values, a.total.values),
               T(a.index, "under18", (a.total - a.adults).values, a.total.values),
+              T(a.index, "kids", kids.values, a.total.values),
+              T(a.index, "young", a[["20-24", "25-29", "30-34"]].sum(axis=1).values, a.total.values),
+              T(a.index, "working", (a.adults - old).values, a.total.values),
+              T(a.index, "oldest", a[["80-84", "85+"]].sum(axis=1).values, a.total.values),
               T(kids.index[kids > 0], "ageing", old[kids > 0].values, kids[kids > 0].values)]
     # men and women: the rows right after each settlement's total row
     sexes, pyr = {}, {}
