@@ -28,7 +28,9 @@ type FC = { type: "FeatureCollection"; features: { id: number; properties: Props
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 
 async function getJSON<T>(path: string): Promise<T> {
-  const r = await fetch(path);
+  // "no-cache": the browser keeps its copy but asks the server whether it changed (a cheap 304 if not),
+  // so a new data release shows up at once instead of after the host's 10-minute cache.
+  const r = await fetch(path, { cache: "no-cache" });
   if (!r.ok) throw new Error(`${path}: HTTP ${r.status}`);
   return (await r.json()) as T;
 }

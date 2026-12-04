@@ -89,7 +89,7 @@ function render(meta: Meta, lang: Lang): void {
 }
 
 const lang = readState(location.search).lang ?? detectLang(navigator.languages ?? [navigator.language], localStorage.getItem("lang"));
-fetch("data/meta.json")
+fetch("data/meta.json", { cache: "no-cache" })
   .then((r) => r.json() as Promise<Meta>)
   .then((meta) => render(meta, lang))
   .catch((e: unknown) => {
